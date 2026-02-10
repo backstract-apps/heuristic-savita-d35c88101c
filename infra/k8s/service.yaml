@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: heuristic-savita-d35c88101c-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: heuristic-savita-d35c88101c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
